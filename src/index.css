@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --cds-blue: #249E5E;
+    --cds-blue-hover: #1E8A51;
+    --cds-blue-soft: #EFFAF3;
+    --cds-ink: #1F1F1F;
+    --cds-muted: #5B6780;
+    --cds-border: #D1D7DC;
+    --cds-surface-alt: #F5F7F8;
+  }
+
+  html {
+    font-family: 'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    color: #1F1F1F;
+  }
+
+  body {
+    background-color: #F5F7FA;
+    color: #1F1F1F;
+    overflow-x: hidden;
+  }
+
+  /* WCAG 2.2 AA Coursera-style crisp focus ring */
+  :focus-visible {
+    outline: 2px solid #249E5E;
+    outline-offset: 2px;
+  }
+}
+
+/* Xerago Primary Action Button */
+.btn-xerago-primary {
+  background-color: #249E5E;
+  box-shadow: inset 0px 0px 12px 0px #13D868;
+  color: #FFFFFF;
+  transition: background-color 150ms ease, opacity 150ms ease;
+}
+.btn-xerago-primary:hover {
+  background-color: #1E8A51;
+}
+.btn-xerago-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Subtle editorial scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
